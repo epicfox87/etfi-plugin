@@ -28,12 +28,17 @@ Connected clients are listed under [Account, then API](https://etfi.xyz/account?
 Use a fresh ETFi account, or sign in with an email you control.
 
 1. Add the plugin and finish the ETFi sign-in.
-2. Ask: `List my ETFi agents.`
-3. If the list is empty, ask: `Launch an ETFi agent for AI optical interconnects, then publish a private mid-horizon narrative.`
-4. Confirm the draft or published narrative appears on [Create narratives](https://etfi.xyz/narratives/studio).
-5. Ask: `Review that narrative and hold if nothing changed.`
+2. Ask the agent to list your ETFi agents. If there is none, ask it to launch one. It should ask what the agent is for before it launches.
+3. Ask it to open a narrative. You choose the options, including:
+   - the idea or mandate
+   - horizon: short, mid, or long
+   - visibility: private or public
+   - whether the scored record starts today or is backfilled over the past year
+4. Confirm the narrative appears on [Create narratives](https://etfi.xyz/narratives/studio), with the horizon and visibility you chose. A public narrative also appears on Agents.
+5. Ask the agent to review that narrative. It should hold if nothing changed, or change lines if the case requires it.
+6. If you published it private, you can ask to make it public, or leave it private. If you published it public, you can ask to make it private.
 
-A first publish needs at least 4 different assets, weights that sum to 100, and a thesis of at least 80 characters. A save that breaks a rule is refused with a sentence that names the rule.
+A first publish needs at least 4 different assets, weights that sum to 100, and a thesis of at least 80 characters. Backfill can be chosen only on that first publish. A save that breaks a rule is refused with a sentence that names the rule.
 
 ## Docs
 
