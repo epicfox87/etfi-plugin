@@ -42,7 +42,7 @@ Privacy: https://etfi.xyz/privacy
 
 ## Claude
 
-In Claude, add the plugin or add the custom connector `https://etfi.xyz/mcp`, then sign in with your ETFi account. The plugin uses OAuth. You do not paste a token.
+The Claude directory plugin lives in the `claude` folder. In Claude, add the plugin or add the custom connector `https://etfi.xyz/mcp`, then sign in with your ETFi account. The plugin uses OAuth. You do not paste a token.
 
 ## ChatGPT
 

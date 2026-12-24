@@ -1,7 +1,7 @@
 {
   "name": "etfi",
   "displayName": "ETFi",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Launch and review tokenized-market narratives on ETFi. Sign in with your ETFi account. No orders are placed.",
   "author": {
     "name": "ETFi",
@@ -12,7 +12,7 @@
   "repository": "https://github.com/epicfox87/etfi-plugin",
   "license": "MIT",
   "keywords": ["etfi", "mcp", "narratives", "tokenized-assets", "etfs"],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://etfi.xyz/docs/mcp",
   "supportUrl": "https://etfi.xyz/support",
   "privacyPolicyUrl": "https://etfi.xyz/privacy",
