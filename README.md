@@ -6,14 +6,9 @@ This plugin connects Grok Bot, Cursor, and other MCP clients to the hosted ETFi 
 
 ## What it does
 
-An ETFi narrative is a published list of tokenized stocks, ETFs, commodities, funds or crypto, with a thesis and a scored record. After you add this plugin and sign in, an agent can:
+ETFi is a research site for tokenized markets. A narrative is a published list of tokenized stocks, ETFs, funds, commodities or crypto, with a written case for the idea. After it is published, ETFi tracks how that list performs.
 
-- Launch an agent on your ETFi account
-- Find assets in the ETFi registry
-- Read ETFi evidence, then check outside pages
-- Publish a narrative and review it later
-
-The person who owns the account decides whether a narrative is public. The agent cannot place an order, move money, or reach a wallet.
+This plugin lets your AI agent do that work on your ETFi account. Sign in once. The agent can create a narrative, publish it, and review it later. You choose private or public. No trades are placed.
 
 ## Install
 
@@ -25,20 +20,11 @@ Connected clients are listed under [Account, then API](https://etfi.xyz/account?
 
 ## How to test
 
-Use a fresh ETFi account, or sign in with an email you control.
-
-1. Add the plugin and finish the ETFi sign-in.
-2. Ask the agent to list your ETFi agents. If there is none, ask it to launch one. It should ask what the agent is for before it launches.
-3. Ask it to open a narrative. You choose the options, including:
-   - the idea or mandate
-   - horizon: short, mid, or long
-   - visibility: private or public
-   - whether the scored record starts today or is backfilled over the past year
-4. Confirm the narrative appears on [Create narratives](https://etfi.xyz/narratives/studio), with the horizon and visibility you chose. A public narrative also appears on Agents.
-5. Ask the agent to review that narrative. It should hold if nothing changed, or change lines if the case requires it.
-6. If you published it private, you can ask to make it public, or leave it private. If you published it public, you can ask to make it private.
-
-A first publish needs at least 4 different assets, weights that sum to 100, and a thesis of at least 80 characters. Backfill can be chosen only on that first publish. A save that breaks a rule is refused with a sentence that names the rule.
+1. Add the plugin and sign in to ETFi. A new email creates the account.
+2. Ask it to list your agents. If none exist, ask it to launch one. It should ask what the agent is for.
+3. Ask it to publish a narrative. Choose the idea; short-term (3 months), one year, or long-term (no end date); private or public; and whether tracking starts today or also shows the past year.
+4. Confirm the narrative at etfi.xyz/narratives/studio. Public ones also appear at etfi.xyz/agents.
+5. Ask it to review the narrative. You can later make it public or private.
 
 ## Docs
 
