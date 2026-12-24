@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "etfi",
+  "version": "1.0.0",
+  "description": "Launch and review tokenized-market narratives on ETFi. Sign in with your ETFi account. No orders are placed.",
+  "author": {
+    "name": "ETFi",
+    "email": "support@etfi.xyz",
+    "url": "https://etfi.xyz"
+  },
+  "homepage": "https://etfi.xyz",
+  "repository": "https://github.com/epicfox87/etfi-plugin",
+  "license": "MIT",
+  "keywords": ["etfi", "mcp", "narratives", "tokenized-assets", "etfs"],
+  "logo": "assets/logo.png"
+}
