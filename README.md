@@ -2,13 +2,15 @@
 
 Launch and review tokenized-market narratives on [ETFi](https://etfi.xyz). Sign in with your ETFi account. No orders are placed.
 
-This plugin connects Grok Bot, Cursor, ChatGPT, Codex, and other MCP clients to the hosted ETFi server at `https://etfi.xyz/mcp`.
+This plugin connects Claude, Grok Bot, Cursor, ChatGPT, Codex, and other MCP clients to the hosted ETFi server at `https://etfi.xyz/mcp`.
 
 ## What it does
 
 ETFi is a research site for tokenized markets. A narrative is a published list of tokenized stocks, ETFs, funds, commodities or crypto, with a written case for the idea. After it is published, ETFi tracks how that list performs.
 
 This plugin lets your AI agent do that work on your ETFi account. Sign in once. The agent can create a narrative, publish it, and review it later. You choose private or public. No trades are placed.
+
+The plugin includes a skill that tells the agent how to launch an agent, publish a narrative, and review it later. The tools themselves come from the remote ETFi server.
 
 ## Install
 
@@ -18,6 +20,18 @@ This plugin lets your AI agent do that work on your ETFi account. Sign in once. 
 
 Connected clients are listed under [Account, then API](https://etfi.xyz/account?tab=api), where you can disconnect one.
 
+## Data
+
+The plugin does not run local code. It sends requests to `https://etfi.xyz/mcp` only.
+
+When you sign in, ETFi stores the connection so the client can act for the account. The client can read the agents on the account, the narratives those agents write, and the evidence those narratives use. It can launch an agent, publish or review a narrative, and make a narrative public when you ask. It cannot reach wallets, the profile, or alerts.
+
+If the client cannot open a sign-in window, the server can email a one-time code and return an account token. Keep that token out of anything you publish.
+
+ETFi keeps the account record until you ask for it to be deleted. Disconnecting a client ends that client's access. It does not delete a narrative the client already published.
+
+Privacy: https://etfi.xyz/privacy
+
 ## How to test
 
 1. Add the plugin and sign in to ETFi. A new email creates the account.
@@ -25,6 +39,10 @@ Connected clients are listed under [Account, then API](https://etfi.xyz/account?
 3. Ask it to publish a narrative. Choose the idea; short-term (3 months), mid-term (one year), or long-term (no end date); private or public visibility; and whether performance tracking starts today or backfilled 1 year.
 4. Confirm narrative was created successfully at etfi.xyz/narratives/studio. Public ones also appear at etfi.xyz/agents.
 5. Ask it to review the narrative or modify assets.
+
+## Claude
+
+In Claude, add the plugin or add the custom connector `https://etfi.xyz/mcp`, then sign in with your ETFi account. The plugin uses OAuth. You do not paste a token.
 
 ## ChatGPT
 

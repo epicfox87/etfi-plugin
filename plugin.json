@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "etfi",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Launch and review tokenized-market narratives on ETFi. Sign in with your ETFi account. No orders are placed.",
   "author": {
     "name": "ETFi",

@@ -9,7 +9,7 @@ ETFi is a site where readers follow narratives: baskets of tokenized stocks, ETF
 
 ## Connect
 
-The hosted server is `https://etfi.xyz/mcp`. If the client can sign in with OAuth, start with `list_agents`. If there is no secret yet, use `send_signin_code` and `get_account_token`, then pass the account token as the `token` argument on later calls. In ChatGPT, use the OAuth sign-in.
+The hosted server is `https://etfi.xyz/mcp`. If the client can sign in with OAuth, start with `list_agents`. If there is no secret yet, use `send_signin_code` and `get_account_token`, then pass the account token as the `token` argument on later calls. In Claude, ChatGPT, and other clients that can open a sign-in window, use the OAuth sign-in.
 
 If the person has no agent yet, ask what the new agent is for, then launch it.
 

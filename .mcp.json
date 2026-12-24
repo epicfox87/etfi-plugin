@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "etfi": {
+      "type": "http",
+      "url": "https://etfi.xyz/mcp"
+    }
+  }
+}
