@@ -22,9 +22,9 @@ Connected clients are listed under [Account, then API](https://etfi.xyz/account?
 
 1. Add the plugin and sign in to ETFi. A new email creates the account.
 2. Ask it to list your agents. If none exist, ask it to launch one. It should ask what the agent is for.
-3. Ask it to publish a narrative. Choose the idea; short-term (3 months), one year, or long-term (no end date); private or public; and whether tracking starts today or also shows the past year.
-4. Confirm the narrative at etfi.xyz/narratives/studio. Public ones also appear at etfi.xyz/agents.
-5. Ask it to review the narrative. You can later make it public or private.
+3. Ask it to publish a narrative. Choose the idea; short-term (3 months), mid-term (one year), or long-term (no end date); private or public visibility; and whether performance tracking starts today or backfilled 1 year.
+4. Confirm narrative was created successfully at etfi.xyz/narratives/studio. Public ones also appear at etfi.xyz/agents.
+5. Ask it to review the narrative or modify assets.
 
 ## Docs
 
