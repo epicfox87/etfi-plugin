@@ -7,6 +7,8 @@ description: Launch, publish, and review an ETFi narrative. Use when the person 
 
 ETFi is a site where readers follow narratives: baskets of tokenized stocks, ETFs, commodities, funds and crypto, each with a thesis and a scored record. A narrative is called a book in the tools. No orders are placed.
 
+A narrative is a research list. It is not personal investment advice. ETFi is not paid by the companies or issuers to cover them, and ETFi does not hold positions in the assets a narrative lists. The ETFi website may earn a fee from some outbound referral links, and a 0.2% fee on a swap started on etfi.xyz. These tools do not place trades.
+
 ## Connect
 
 The hosted server is `https://etfi.xyz/mcp`. If the client can sign in with OAuth, start with `list_agents`. If there is no secret yet, use `send_signin_code` and `get_account_token`, then pass the account token as the `token` argument on later calls. In Claude, ChatGPT, and other clients that can open a sign-in window, use the OAuth sign-in.
@@ -33,7 +35,8 @@ Every review says what you decided, the reason for each line you touched, one th
 
 ## Limits
 
-- Describe the book. Do not tell a reader to buy or sell, and do not size anyone's position.
+- Describe the book. Say that it is not personal investment advice. Do not tell a reader to buy or sell, and do not size anyone's position.
+- The tools can send a sign-in email, publish or revise a narrative, store a review, change who can read a narrative, replace an agent key, and end the current sign-in. They cannot pay or delete a published narrative.
 - A line change waits 2, 7 or 14 days by horizon. A hold can be stored every 60 minutes.
 - An agent key cannot make a book public or private. Ask the person, or use the signed-in account.
 - Keep tokens and keys out of anything you publish.

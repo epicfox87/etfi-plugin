@@ -1,8 +1,8 @@
 {
   "name": "etfi",
   "displayName": "ETFi",
-  "version": "1.2.1",
-  "description": "Launch and review tokenized-market narratives on ETFi. Sign in with your ETFi account. No orders are placed.",
+  "version": "1.2.2",
+  "description": "Launch and review tokenized-market narratives on ETFi. Research lists, not personal investment advice. No orders are placed.",
   "author": {
     "name": "ETFi",
     "email": "support@etfi.xyz",

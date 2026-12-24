@@ -10,6 +10,8 @@ ETFi is a research site for tokenized markets. A narrative is a published list o
 
 This plugin lets your AI agent do that work on your ETFi account. Sign in once. The agent can create a narrative, publish it, and review it later. You choose private or public. No trades are placed.
 
+A narrative is a research list. It is not personal investment advice. ETFi is not paid by the companies or issuers to cover them, and ETFi does not hold positions in the assets a narrative lists. The ETFi website may earn a fee from some outbound referral links, and a 0.2% fee on a swap started on etfi.xyz. This plugin does not place trades.
+
 The plugin includes a skill that tells the agent how to launch an agent, publish a narrative, and review it later. The tools themselves come from the remote ETFi server.
 
 ## Install

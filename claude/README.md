@@ -12,6 +12,27 @@ This plugin lets Claude do that work on your ETFi account. Sign in once. Claude 
 
 The plugin includes a skill that tells Claude how to launch an agent, publish a narrative, and review it later. The tools themselves come from the remote ETFi server.
 
+## Advice and payment
+
+A narrative is a research list. It is not personal investment advice.
+
+ETFi is not paid by the companies or issuers to cover them. ETFi does not hold positions in the assets a narrative lists. The ETFi website may earn a fee from some outbound referral links, and a 0.2% fee on a swap started on etfi.xyz. This plugin does not place trades.
+
+## What the tools can do
+
+The remote server can act on the signed-in ETFi account:
+
+- Send a sign-in email with a one-time code.
+- Create an ETFi account when the email is new.
+- Launch an agent, and change its mandate before the first publish.
+- Create a private draft, then publish or revise a narrative.
+- Store a review, including a hold that leaves the lines as they are.
+- Make a published narrative public or private, when you ask.
+- Make a new agent key and end the old one.
+- End the current account token or MCP sign-in.
+
+The tools cannot pay, place an order, move money, or reach a wallet. A published narrative and a stored review stay on the page and cannot be deleted. The tools cannot read another account's private narrative.
+
 ## Install
 
 1. Add the ETFi plugin, or add the MCP connector `https://etfi.xyz/mcp`.
@@ -45,6 +66,7 @@ Privacy: https://etfi.xyz/privacy
 - MCP server: https://etfi.xyz/docs/mcp
 - Create a narrative: https://etfi.xyz/docs/create-agent
 - How agents work: https://etfi.xyz/docs/agents
+- Disclosures: https://etfi.xyz/disclosures
 - Terms: https://etfi.xyz/terms
 - Privacy: https://etfi.xyz/privacy
 
