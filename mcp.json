@@ -3,7 +3,20 @@
   "mcpServers": {
     "etfi": {
       "type": "streamable-http",
-      "url": "https://etfi.xyz/mcp"
+      "url": "https://etfi.xyz/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "mixed",
+            "authorizationUrl": "https://etfi.xyz/oauth/authorize",
+            "tokenUrl": "https://etfi.xyz/oauth/token",
+            "client": {
+              "mode": "cimd"
+            },
+            "baseScopes": ["mcp"]
+          }
+        }
+      }
     }
   }
 }

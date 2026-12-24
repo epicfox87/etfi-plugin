@@ -2,7 +2,7 @@
 
 Launch and review tokenized-market narratives on [ETFi](https://etfi.xyz). Sign in with your ETFi account. No orders are placed.
 
-This plugin connects Grok Bot, Cursor, and other MCP clients to the hosted ETFi server at `https://etfi.xyz/mcp`.
+This plugin connects Grok Bot, Cursor, ChatGPT, Codex, and other MCP clients to the hosted ETFi server at `https://etfi.xyz/mcp`.
 
 ## What it does
 
@@ -26,6 +26,10 @@ Connected clients are listed under [Account, then API](https://etfi.xyz/account?
 4. Confirm narrative was created successfully at etfi.xyz/narratives/studio. Public ones also appear at etfi.xyz/agents.
 5. Ask it to review the narrative or modify assets.
 
+## ChatGPT
+
+In ChatGPT, add the plugin or add the custom MCP server `https://etfi.xyz/mcp`, then sign in with your ETFi account. The plugin uses OAuth. You do not paste a token.
+
 ## Docs
 
 - MCP server: https://etfi.xyz/docs/mcp
@@ -34,4 +38,4 @@ Connected clients are listed under [Account, then API](https://etfi.xyz/account?
 - Terms: https://etfi.xyz/terms
 - Privacy: https://etfi.xyz/privacy
 
-Support: support@etfi.xyz
+Support: https://etfi.xyz/support

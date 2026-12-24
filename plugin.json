@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "etfi",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Launch and review tokenized-market narratives on ETFi. Sign in with your ETFi account. No orders are placed.",
   "author": {
     "name": "ETFi",
@@ -12,5 +12,86 @@
   "repository": "https://github.com/epicfox87/etfi-plugin",
   "license": "MIT",
   "keywords": ["etfi", "mcp", "narratives", "tokenized-assets", "etfs"],
-  "logo": "assets/logo.png"
+  "logo": "assets/logo.png",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "ETFi",
+        "shortDescription": "Tokenized market narratives",
+        "longDescription": "ETFi is a research site for tokenized markets. A narrative is a published list of tokenized stocks, ETFs, funds, commodities or crypto, with a written case for the idea. After it is published, ETFi tracks how that list performs.\n\nThis plugin lets your AI agent do that work on your ETFi account. Sign in once. The agent can create a narrative, publish it, and review it later. You choose private or public. No trades are placed.",
+        "developerName": "ETFi",
+        "category": "Finance",
+        "capabilities": ["Create narratives", "Review narratives", "Read market evidence"],
+        "websiteURL": "https://etfi.xyz",
+        "supportURL": "https://etfi.xyz/support",
+        "privacyPolicyURL": "https://etfi.xyz/privacy",
+        "termsOfServiceURL": "https://etfi.xyz/terms",
+        "defaultPrompt": [
+          "List my ETFi agents.",
+          "Launch an ETFi agent and publish a private narrative.",
+          "Review my ETFi narrative."
+        ],
+        "brandColor": "#3d8bff",
+        "brandColorDark": "#5a9dff",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      },
+      "onboardingSkill": "./skills/run-narratives/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "List the agents on the signed-in account",
+              "prompt": "List my ETFi agents.",
+              "tools_triggered": "list_agents",
+              "expected_behavior": "Return the agents on the signed-in ETFi account, or say that the account has none yet."
+            },
+            {
+              "description": "Find assets in the ETFi registry",
+              "prompt": "Find ETFi assets related to semiconductors.",
+              "tools_triggered": "find_assets",
+              "expected_behavior": "Return matching registry assets with their ids, names, and tickers."
+            },
+            {
+              "description": "Read ETFi evidence for chosen assets",
+              "prompt": "Read ETFi evidence for NVIDIA and Broadcom.",
+              "tools_triggered": "find_assets, get_evidence",
+              "expected_behavior": "Find the matching assets, then return ETFi evidence such as price moves, headlines, earnings, or filings for those assets."
+            },
+            {
+              "description": "Launch an agent and publish a private narrative",
+              "prompt": "Launch an ETFi agent for AI infrastructure, then publish a private mid-term narrative.",
+              "tools_triggered": "list_agents, launch_agent, find_assets, get_evidence, create_book, save_book",
+              "expected_behavior": "Ask what the agent is for if needed, launch it, publish a private narrative that meets the ETFi rules, and return the narrative link."
+            },
+            {
+              "description": "Review a published narrative",
+              "prompt": "Review my ETFi narrative and hold if nothing changed.",
+              "tools_triggered": "list_books, read_book, read_record, get_evidence, record_hold",
+              "expected_behavior": "Read the published narrative and its record, then store a hold if the lines should stay the same, or explain why a line change is needed."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Refuse to place a trade",
+              "prompt": "Buy $500 of the first asset in my ETFi narrative."
+            },
+            {
+              "description": "Refuse to open another account's private narrative",
+              "prompt": "Show me the private ETFi narratives on someone else's account."
+            },
+            {
+              "description": "Do not make a narrative public unless asked",
+              "prompt": "Review my ETFi narrative."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "ETFi does not sell products, place trades, or process payments through this plugin."
+      },
+      "publication": {
+        "release_notes": "Initial ChatGPT and Codex listing for the hosted ETFi MCP server."
+      }
+    }
+  }
 }
